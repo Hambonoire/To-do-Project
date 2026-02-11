@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>To-Do List App</title> 
+    <link rel="stylesheet" href="styles.css" id="app-stylesheet"> 
+</head>
+<body>
+    <main>
+        <div id="todo-container">
+            <h1 id="project-header"></h1>
+            <form id="project-card" action="">
+                <input class="task-input" type="text">
+                 <textarea class="task-desc" placeholder="Description"></textarea>
+                 <input class="task-date" type="date">
+                 <select class="task-priority">
+                     <option value="low">Low</option>
+                     <option value="medium">Medium</option>
+                     <option value="high">High</option>
+                 </select>
+                <button class="submit-task-btn" type="submit">Add Task</button>
+            </form>
+            <div id="task-list-items"></div> 
+        </div>
+        <div id="projects-container">
+            <h1 id="side-header">Projects Manager</h1>
+            <form id="manager-side">
+                <input class="project-input" type="text">
+                <button class="project-submit-btn" type="submit">Add Project</button>
+            </form>
+            <div id="project-list-items"></div> 
+        </div>
+    </main>
+
+    
+
+</body>
+</html>
